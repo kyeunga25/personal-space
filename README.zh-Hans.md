@@ -83,7 +83,7 @@ flowchart LR
 
 ## 快速开始
 
-要求：Node.js 22.22.3 或以上、npm 10 或以上。
+要求：Node.js 22.23.4 或以上、npm 10 或以上。
 
 ```bash
 npm ci

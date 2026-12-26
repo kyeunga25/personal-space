@@ -88,7 +88,7 @@ Pinned package versions are recorded in [`package.json`](package.json) and
 
 ## Quick start
 
-Requirements: Node.js 22.22.3 or newer and npm 10 or newer.
+Requirements: Node.js 22.23.4 or newer and npm 10 or newer.
 
 ```bash
 npm ci
