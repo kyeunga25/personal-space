@@ -17,7 +17,7 @@ resource identifier、真實內容或私人營運資料提交到 Git。
 
 ## 1. 需要準備
 
-- Node.js 22.22.3 或以上；
+- Node.js 22.23.4 或以上；
 - npm 10 或以上；
 - 你有權使用的原始碼副本；
 - 你自己的 Cloudflare 帳戶；
