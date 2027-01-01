@@ -44,27 +44,27 @@
     "check": "npm run format:check && npm run lint && npm run typecheck && npm test && npm run build && npm run worker:types:check && npm run worker:dry-run"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "14.4.1",
-    "astro": "7.4.14",
+    "@astrojs/cloudflare": "15.0.1",
+    "astro": "7.5.4",
     "fast-xml-parser": "^5.12.2",
-    "jose": "6.2.13",
-    "marked": "18.1.1",
-    "sanitize-html": "2.18.2"
+    "jose": "6.3.1",
+    "marked": "18.4.5",
+    "sanitize-html": "2.19.0"
   },
   "devDependencies": {
-    "@astrojs/check": "0.9.11",
+    "@astrojs/check": "0.9.12",
     "@eslint/js": "10.0.1",
-    "@types/node": "26.6.5",
+    "@types/node": "26.6.12",
     "@types/sanitize-html": "2.16.2",
-    "eslint": "10.13.0",
-    "eslint-plugin-astro": "3.2.1",
-    "globals": "17.13.0",
-    "prettier": "3.9.6",
-    "prettier-plugin-astro": "0.14.1",
-    "typescript": "6.0.3",
-    "typescript-eslint": "8.72.0",
-    "vitest": "5.0.5",
-    "wrangler": "4.176.1"
+    "eslint": "10.17.0",
+    "eslint-plugin-astro": "3.2.3",
+    "globals": "17.15.1",
+    "prettier": "3.10.3",
+    "prettier-plugin-astro": "1.1.2",
+    "typescript": "7.1.2",
+    "typescript-eslint": "8.79.0",
+    "vitest": "5.1.2",
+    "wrangler": "4.177.0"
   },
   "allowScripts": {
     "fsevents@2.3.3": true,
